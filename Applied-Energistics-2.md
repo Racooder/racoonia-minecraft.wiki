@@ -1,8 +1,8 @@
-# Applied Energistics
+# Applied Energistics 2
 
 ## ME System
 
-[Applied Energistics](#) ermöglich es ein fortschrittliches Lagersystem zu bauen.
+[Applied Energistics 2](#) ermöglich es ein fortschrittliches Lagersystem zu bauen.
 Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](#auto-crafting) oder [Wireless Access](#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](#kabel) mit dem ME Controller verbunden werden.
 
 ## Kabel
@@ -19,7 +19,7 @@ Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Cra
 
 ![controller](https://user-images.githubusercontent.com/76227605/165812145-4490713e-d384-4816-a3d2-c3dc21e3a3a5.png)
 
-Die [ME Systeme](#me-system) in [Applied Energistics](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
+Die [ME Systeme](#me-system) in [Applied Energistics 2](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
 
 ## Energie
 
@@ -41,4 +41,4 @@ Auf ein [ME System](#me-system) kann aus der Ferne kabellos über ein Wireless T
 
 ![molecular_assembler](https://user-images.githubusercontent.com/76227605/165812248-d8546408-4900-424e-8858-cfa12ae0dc8b.png)
 
-Applied Energistics ermöglicht es ein [ME System](#me-system) automatisch, in Patterns gespeicherte Rezepte, craften zu lassen. Mehr Informationen darüber sind [hier](https://appliedenergistics.github.io/features/auto-crafting) zu finden.
+Applied Energistics 2 ermöglicht es ein [ME System](#me-system) automatisch, in Patterns gespeicherte Rezepte, craften zu lassen. Mehr Informationen darüber sind [hier](https://appliedenergistics.github.io/features/auto-crafting) zu finden.
