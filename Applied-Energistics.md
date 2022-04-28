@@ -7,7 +7,7 @@ Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Cra
 
 ## Kabel
 
-!fluix_glass_cable.png
+![fluix_glass_cable](https://user-images.githubusercontent.com/76227605/165812052-217f61d2-b9e8-4dd6-ab29-147eb6883283.png)
 
 - Das Fluix ME Glass Cable ist das einfachste [Kabel](#kabel) das [Energie](#energie) und bis zu 8 [Channel](#channel) überträgt.
 - Das Fluix ME Covered Cable hat keine Vorteile zum Fluix ME Glass Cable. Sie kann jedoch auch als ästhetische Alternative verwendet werden.
@@ -17,13 +17,13 @@ Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Cra
 
 ## Channel
 
-!mecontroller.png
+![controller](https://user-images.githubusercontent.com/76227605/165812145-4490713e-d384-4816-a3d2-c3dc21e3a3a5.png)
 
 Die [ME Systeme](#me-system) in [Applied Energistics](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
 
 ## Energie
 
-!energy_cell.png
+![energy_cell](https://user-images.githubusercontent.com/76227605/165812180-da835cb7-08a9-424a-bab2-29d7e748d8fd.png)
 
 [ME Netzwerke](#me-system) benötigen [Energie](#energie) um zu funktionieren. Diese wird in AE pro Tick ($\frac{ae}{t}$) gemessen. Um das [System](#me-system) mit [Energie](#energie) zu versorgen kann entweder eine Vibration Chamber verbunden oder ein Energy Acceptor genutzt werden um Energie Quellen kompatibler Mods genutzt werden.
 
@@ -33,12 +33,12 @@ Quarz Fiber kann genutzt werden um nur [Energie](#energie) ohne etwas anderes zw
 
 ## Wireless Access
 
-!wireless_receiver.png
+![wireless_receiver](https://user-images.githubusercontent.com/76227605/165812224-24ccfe3c-56b1-4257-8cb1-dc8fdbfceb6a.png)
 
 Auf ein [ME System](#me-system) kann aus der Ferne kabellos über ein Wireless Terminal zugegriffen werden. Davor muss ein Wireless Access Point am [System](#me-system) angebracht werden und das Wireless Terminal muss in einem ME Security Terminal mit dem [System](#me-system) verbunden werden. Die Reichweite der Verbindung lässt sich durch das installieren von Wireless Boostern im Wireless Access Point erhöhen. Dies erhöht aber auch den [Energieverbrauch](#energie).
 
 ## Auto-Crafting
 
-!molecular_assembler.png
+![molecular_assembler](https://user-images.githubusercontent.com/76227605/165812248-d8546408-4900-424e-8858-cfa12ae0dc8b.png)
 
 Applied Energistics ermöglicht es ein [ME System](#me-system) automatisch, in Patterns gespeicherte Rezepte, craften zu lassen. Mehr Informationen darüber sind [hier](https://appliedenergistics.github.io/features/auto-crafting) zu finden.
