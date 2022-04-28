@@ -19,4 +19,11 @@
 
 ### [Utility](minecraft-refabricated#utility)
 
+- [Additional Additions](additional-additions)
+- [Arcanus](arcanus)
+- [Artifacts](minecraft-refabricated#artifacts)
+- [Artifality](minecraft-refabricated#artifality)
+
 ### [Mobs](minecraft-refabricated#mobs)
+
+- [AdventureZ](#adventurez)
