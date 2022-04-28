@@ -1,4 +1,6 @@
-# [Minecraft Refabricated](minecraft-refabricated)
+# [Racoonia Minecraft](home)
+
+## [Minecraft Refabricated](minecraft-refabricated)
 
 ### [Building and World](minecraft-refabricated#building-and-world)
 
