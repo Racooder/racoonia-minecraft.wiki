@@ -18,7 +18,7 @@
 >   - [Artifacts](#artifacts)
 >   - [Artifality](#artifality)
 >   - [Campanion](#campanion)
->   - [Beacon Overhaul](#beacon-overhaul)
+>   - [Beacon Overhaul](beacon-overhaul)
 > - [Mobs](#mobs)
 >   - [AdventureZ](#adventurez)
 
