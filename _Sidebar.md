@@ -10,7 +10,6 @@
 ### [Technik](minecraft-refabricated#technik)
 
 - [Applied Energistics 2](applied-energistics-2)
-    - [ME System](applied-energistics-2#me-system)
     - [Kabel](applied-energistics-2#kabel)
     - [Channel](applied-energistics-2#channel)
     - [Energie](applied-energistics-2#energie)
