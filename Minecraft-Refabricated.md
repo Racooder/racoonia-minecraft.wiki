@@ -1,0 +1,40 @@
+# Minecraft Refabricated
+
+## Inhaltsverzeichnis
+
+- [Building and World](#building-and-world)
+	- [Twigs](#twigs)
+	- [Architects Palette](#architects-palette)
+- [Technik](#technik)
+	- [Applied Energistics](#applied-energistics)
+		- [ME System](#me-system)
+		- [Kabel](#kabel)
+		- [Channel](#channel)
+		- [Energie](#energie)
+		- [Wireless Access](#wireless-access)
+		- [Auto-Crafting](#auto-crafting)
+- [Utility](#utility)
+	- [Arcanus](#arcanus)
+	- [Artifacts](#artifacts)
+	- [Artifality](#artifality)
+	- [Additional Additions](#additional-additions)
+
+## Building and World
+
+### Twigs
+
+[Twigs](#twigs) fügt neue und interessante Materialien sowie neue Versionen von Vanilla-Blöcken hinzu!
+
+### Architects Palette
+
+[Architects Palette](#architects-palette) ist eine Mod die dir bei allen Arten von Bauten helfen soll. Ob nun riesige Burgmauern, ein gefrorener Zaubererturm, Ruinen in End, eine geschäftige Werkstatt oder einfach nur einen Keller aus Fleisch, Die Mod bietet eine einzigartige Sammlung von Blöcken, die Bauten neue Farben und Texturen verleihen.
+
+## Technik
+
+### Applied Energistics
+
+[Applied Energistics](#Applied-Energistics) fügt verschiedene Items und Maschienen hinzu. Unter anderem das [ME System](#ME-System), welches unten genauer erklärt wird. Weitere Details und Erklärungen sind im [offiziellen Wiki der Mod](https://appliedenergistics.github.io/) zu finden.
+
+## Utility
+
+## Mobs
