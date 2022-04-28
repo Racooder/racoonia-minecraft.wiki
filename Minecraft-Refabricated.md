@@ -18,6 +18,7 @@
 >   - [Artifacts](#artifacts)
 >   - [Artifality](#artifality)
 >   - [Campanion](#campanion)
+>   - [Beacon Overhaul](#beacon-overhaul)
 > - [Mobs](#mobs)
 >   - [AdventureZ](#adventurez)
 
@@ -70,6 +71,10 @@ Artifality ist eine Minecraft Mod, die das Gameplay ein wenig auflockert, indem 
 ### Campanion
 
 Campanion ist eine Mod die das Leben in der Fremde mit zusätzlichen Gegenständen und Hilfsmitteln bereichert.
+
+### Beacon Overhaul
+
+[Beacon Overhaul](beacon-overhaul) führt ein Stufensystem und eine bessere Effektskalierung für Beacons ein.
 
 ## Mobs
 
