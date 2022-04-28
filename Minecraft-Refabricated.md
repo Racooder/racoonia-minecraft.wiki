@@ -33,7 +33,7 @@
 
 ### Applied Energistics
 
-[Applied Energistics](#Applied-Energistics) fügt verschiedene Items und Maschienen hinzu. Unter anderem das [ME System](#ME-System), welches unten genauer erklärt wird. Weitere Details und Erklärungen sind im [offiziellen Wiki der Mod](https://appliedenergistics.github.io/) zu finden.
+[Applied Energistics](applied-energistics) fügt verschiedene Items und Maschienen hinzu. Unter anderem das [ME System](applied-energistics#me-system), welches unten genauer erklärt wird. Weitere Details und Erklärungen sind im [offiziellen Wiki der Mod](https://appliedenergistics.github.io/) zu finden.
 
 ## Utility
 
