@@ -12,7 +12,7 @@
 >       - [Wireless Access](applied-energistics-2#wireless-access)
 >       - [Auto-Crafting](applied-energistics-2#auto-crafting)
 > - [Utility](minecraft-refabricated#utility)
-> - [Additional Additions](additional-additions)]  
+> - [Additional Additions](additional-additions)
 > - [Mobs](minecraft-refabricated#mobs)
 
 # Mods
