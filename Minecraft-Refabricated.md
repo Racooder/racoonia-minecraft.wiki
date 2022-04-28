@@ -3,6 +3,8 @@
 > - [Building and World](#building-and-world)
 >   - [Twigs](#twigs)
 >   - [Architects Palette](#architects-palette)
+>   - [Blockus](#blockus)
+>   - [BetterEnd](betterend)
 > - [Technik](#technik)
 >   - [Applied Energistics 2](applied-energistics-2)
 >       - [Kabel](applied-energistics-2#kabel)
@@ -15,6 +17,7 @@
 >   - [Arcanus](arcanus)
 >   - [Artifacts](#artifacts)
 >   - [Artifality](#artifality)
+>   - [Campanion](#campanion)
 > - [Mobs](#mobs)
 >   - [AdventureZ](#adventurez)
 
@@ -29,6 +32,14 @@ Twigs fügt neue und interessante Materialien sowie neue Versionen von Vanilla-B
 ### Architects Palette
 
 Architects Palette ist eine Mod die dir bei allen Arten von Bauten helfen soll. Ob nun riesige Burgmauern, ein gefrorener Zaubererturm, Ruinen in End, eine geschäftige Werkstatt oder einfach nur einen Keller aus Fleisch, Die Mod bietet eine einzigartige Sammlung von Blöcken, die Bauten neue Farben und Texturen verleihen.
+
+### Blockus
+
+Blockus ist eine Mod, die verschiedenste neue Blöcke hinzufügt.
+
+### BetterEnd
+
+[BetterEnd](betterend) fügt neue Biome im End hinzu und verändert die bestehenden.
 
 ## Technik
 
@@ -55,6 +66,10 @@ Die von dieser Mod hinzugefügten Gegenstände können in wenigen Truhen in Vani
 ### Artifality
 
 Artifality ist eine Minecraft Mod, die das Gameplay ein wenig auflockert, indem sie einige neue Gegenstände, Blöcke, Verzauberungen und andere Dinge zur Minecraft-Welt hinzufügt.
+
+### Campanion
+
+Campanion ist eine Mod die das Leben in der Fremde mit zusätzlichen Gegenständen und Hilfsmitteln bereichert.
 
 ## Mobs
 
