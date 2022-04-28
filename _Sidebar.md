@@ -9,7 +9,7 @@
 
 ### [Technik](minecraft-refabricated#technik)
 
-- [Applied Energistics](applied-energistics-2)
+- [Applied Energistics 2](applied-energistics-2)
     - [ME System](applied-energistics-2#me-system)
     - [Kabel](applied-energistics-2#kabel)
     - [Channel](applied-energistics-2#channel)
