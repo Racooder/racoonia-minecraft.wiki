@@ -25,7 +25,7 @@
 - [Artifacts](minecraft-refabricated#artifacts)
 - [Artifality](minecraft-refabricated#artifality)
 - [Campanion](minecraft-refabricated#campanion)
-- [Beacon Overhaul](minecraft-refabricated#beacon-overhaul)
+- [Beacon Overhaul](beacon-overhaul)
 
 ### [Mobs](minecraft-refabricated#mobs)
 
