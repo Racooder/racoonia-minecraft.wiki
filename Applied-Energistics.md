@@ -3,23 +3,23 @@
 ## ME System
 
 [Applied Energistics](#) ermöglich es ein fortschrittliches Lagersystem zu bauen.
-Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](#auto-crafting) oder [Wireless Access](#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](Applied%20Energistics#Kabel) mit dem [[ME Controller]] verbunden werden.
+Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](#auto-crafting) oder [Wireless Access](#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](#kabel) mit dem ME Controller verbunden werden.
 
 ## Kabel
 
 ![[fluix_glass_cable.png]]
 
-- Das [[Fluix ME Glass Cable]] ist das einfachste [Kabel](Applied%20Energistics#Kabel) das [Energie](Applied%20Energistics#Energie) und bis zu 8 [Channel](Applied%20Energistics#Channel) überträgt.
-- Das [[Fluix ME Covered Cable]] hat keine Vorteile zum [[Fluix ME Glass Cable]]. Sie kann jedoch auch als ästhetische Alternative verwendet werden.
-- Das [[Fluix ME Smart Cable]] funktioniert wie das [[Fluix ME Glass Cable]] zeigt jedoch durch leuchtende Streifen an wieviele [Channel](Applied%20Energistics#Channel) gerade in Verwendung sind.
-- Der [[ME Toggle Bus]] funktioniert ähnlich wie das [[Fluix ME Glass Cable]] aber der Verbindungsstatus kann über Redstone umgeschaltet werden. Damit kann ein Abschnitt eines [ME-Netzwerks](Applied%20Energistics#ME%20System) abgetrennt werden. Wärend der [[ME Toggle Bus]] bei aktivem Signal die Verbindung aktiviert, sorgt der [[ME Inverted Toggle Bus]] für das umgekehrte Verhalten, indem die Verbindung stattdessen deaktiviert wird.
-- Das [[Fluix ME Dense Coverd Cable]] überträgt bis zu 32 [Channel](Applied%20Energistics#Channel) und zeigt wie das [[Fluix ME Smart Cable]] die verwendeten [Channel](Applied%20Energistics#Channel) an, unterstützt aber nicht, wie kleinere Kabel, den [[ME Toggle Bus]].
+- Das Fluix ME Glass Cable ist das einfachste [Kabel](#kabel) das [Energie](#energie) und bis zu 8 [Channel](#channel) überträgt.
+- Das Fluix ME Covered Cable hat keine Vorteile zum Fluix ME Glass Cable. Sie kann jedoch auch als ästhetische Alternative verwendet werden.
+- Das Fluix ME Smart Cable funktioniert wie das Fluix ME Glass Cable zeigt jedoch durch leuchtende Streifen an wieviele [Channel](#channel) gerade in Verwendung sind.
+- Der ME Toggle Bus funktioniert ähnlich wie das Fluix ME Glass Cable aber der Verbindungsstatus kann über Redstone umgeschaltet werden. Damit kann ein Abschnitt eines [ME-Netzwerks](Applied%20Energistics#ME%20System) abgetrennt werden. Wärend der ME Toggle Bus bei aktivem Signal die Verbindung aktiviert, sorgt der ME Inverted Toggle Bus für das umgekehrte Verhalten, indem die Verbindung stattdessen deaktiviert wird.
+- Das Fluix ME Dense Coverd Cable überträgt bis zu 32 [Channel](#channel) und zeigt wie das Fluix ME Smart Cable die verwendeten [Channel](#channel) an, unterstützt aber nicht, wie kleinere Kabel, den ME Toggle Bus.
 
 ## Channel
 
 ![[mecontroller.png]]
 
-Die [ME Systeme](Applied%20Energistics#ME%20System) in [[Applied Energistics]] benötigen [Channels](Applied%20Energistics#Channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](Applied%20Energistics#Energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](Applied%20Energistics#ME%20System) kann so eine Menge [Energie](Applied%20Energistics#Energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
+Die [ME Systeme](#me-system) in [Applied Energistics](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](Applied%20Energistics#Energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](Applied%20Energistics#ME%20System) kann so eine Menge [Energie](Applied%20Energistics#Energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
 
 ## Energie
 
