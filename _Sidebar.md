@@ -6,6 +6,8 @@
 
 - [Twigs](minecraft-refabricated#twigs)
 - [Architects Palette](minecraft-refabricated#architects-palette)
+- [Blockus](minecraft-refabricated#blockus)
+- [BetterEnd](betterend)
 
 ### [Technik](minecraft-refabricated#technik)
 
@@ -22,6 +24,7 @@
 - [Arcanus](arcanus)
 - [Artifacts](minecraft-refabricated#artifacts)
 - [Artifality](minecraft-refabricated#artifality)
+- [Campanion](minecraft-refabricated#campanion)
 
 ### [Mobs](minecraft-refabricated#mobs)
 
