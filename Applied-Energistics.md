@@ -3,7 +3,7 @@
 ## ME System
 
 [Applied Energistics](#) ermöglich es ein fortschrittliches Lagersystem zu bauen.
-Aus einem [[ME Controller]], einem [[ME Drive]] und einem [[ME Terminal]] (oder einem [[ME Crafting Terminal]]) kann die einfachste Form eines ME Systems gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](Applied%20Energistics#Auto-Crafting) oder [Wireless Access](Applied%20Energistics#Wireless%20Access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](Applied%20Energistics#Kabel) mit dem [[ME Controller]] verbunden werden.
+Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](#auto-crafting) oder [Wireless Access](#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](Applied%20Energistics#Kabel) mit dem [[ME Controller]] verbunden werden.
 
 ## Kabel
 
