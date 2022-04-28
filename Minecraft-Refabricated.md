@@ -12,6 +12,7 @@
 >       - [Wireless Access](applied-energistics-2#wireless-access)
 >       - [Auto-Crafting](applied-energistics-2#auto-crafting)
 > - [Utility](minecraft-refabricated#utility)
+> - [Additional Additions](additional-additions)]  
 > - [Mobs](minecraft-refabricated#mobs)
 
 # Mods
@@ -33,5 +34,9 @@ Architects Palette ist eine Mod die dir bei allen Arten von Bauten helfen soll. 
 Das Hauptmerkmal von [Applied Energistics 2](applied-energistics-2) ist das ME-Netzwerk, das eine Reihe von miteinander verbundenen Blöcken und Kabeln darstellt, die zu einem System gruppiert sind, in dem Speicher, Energie und Funktionen zwischen mehreren Komponenten zusammenarbeiten.
 
 ## Utility
+
+### Additional Additions
+
+[Additional Additions](additional-additions) ist eine Mod, die darauf abzielt, zusätzliche Verwendungsmöglichkeiten für Kupfer-, Amethyst- und Glow Ink Sacs sowie andere nützliche zusätzliche Ergänzungen zum Spiel hinzuzufügen.
 
 ## Mobs
