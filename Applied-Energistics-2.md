@@ -1,7 +1,3 @@
-# Applied Energistics 2
-
-## ME System
-
 [Applied Energistics 2](#) ermöglich es ein fortschrittliches Lagersystem zu bauen.
 Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](#auto-crafting) oder [Wireless Access](#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit [Kabeln](#kabel) mit dem ME Controller verbunden werden.
 
