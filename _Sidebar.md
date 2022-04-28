@@ -3,6 +3,6 @@
 		- [Twigs](Minecraft-Refabricated#Twigs)
 		- [Architects Palette](Minecraft-Refabricated#Architects-Palette)
 	- [Technik](Minecraft-Refabricated#Technik)
-		- [Applied Energistics](Minecraft-Refabricated#Applied-Energistics)
+		- [Applied Energistics](Applied-Energistics)
 	- [Utility](Minecraft-Refabricated#Utility)
 	- [Mobs](Minecraft-Refabricated#Mobs)
