@@ -9,13 +9,13 @@
 
 ### [Technik](minecraft-refabricated#technik)
 
-- [Applied Energistics](applied-energistics)
-    - [ME System](applied-energistics#me-system)
-    - [Kabel](applied-energistics#kabel)
-    - [Channel](applied-energistics#channel)
-    - [Energie](applied-energistics#energie)
-    - [Wireless Access](applied-energistics#wireless-access)
-    - [Auto-Crafting](applied-energistics#auto-crafting)
+- [Applied Energistics](applied-energistics-2)
+    - [ME System](applied-energistics-2#me-system)
+    - [Kabel](applied-energistics-2#kabel)
+    - [Channel](applied-energistics-2#channel)
+    - [Energie](applied-energistics-2#energie)
+    - [Wireless Access](applied-energistics-2#wireless-access)
+    - [Auto-Crafting](applied-energistics-2#auto-crafting)
 
 ### [Utility](minecraft-refabricated#utility)
 
