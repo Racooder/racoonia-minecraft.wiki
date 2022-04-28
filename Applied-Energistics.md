@@ -7,38 +7,38 @@ Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Cra
 
 ## Kabel
 
-![[fluix_glass_cable.png]]
+!fluix_glass_cable.png
 
 - Das Fluix ME Glass Cable ist das einfachste [Kabel](#kabel) das [Energie](#energie) und bis zu 8 [Channel](#channel) überträgt.
 - Das Fluix ME Covered Cable hat keine Vorteile zum Fluix ME Glass Cable. Sie kann jedoch auch als ästhetische Alternative verwendet werden.
 - Das Fluix ME Smart Cable funktioniert wie das Fluix ME Glass Cable zeigt jedoch durch leuchtende Streifen an wieviele [Channel](#channel) gerade in Verwendung sind.
-- Der ME Toggle Bus funktioniert ähnlich wie das Fluix ME Glass Cable aber der Verbindungsstatus kann über Redstone umgeschaltet werden. Damit kann ein Abschnitt eines [ME-Netzwerks](Applied%20Energistics#ME%20System) abgetrennt werden. Wärend der ME Toggle Bus bei aktivem Signal die Verbindung aktiviert, sorgt der ME Inverted Toggle Bus für das umgekehrte Verhalten, indem die Verbindung stattdessen deaktiviert wird.
+- Der ME Toggle Bus funktioniert ähnlich wie das Fluix ME Glass Cable aber der Verbindungsstatus kann über Redstone umgeschaltet werden. Damit kann ein Abschnitt eines [ME-Netzwerks](#me-system) abgetrennt werden. Wärend der ME Toggle Bus bei aktivem Signal die Verbindung aktiviert, sorgt der ME Inverted Toggle Bus für das umgekehrte Verhalten, indem die Verbindung stattdessen deaktiviert wird.
 - Das Fluix ME Dense Coverd Cable überträgt bis zu 32 [Channel](#channel) und zeigt wie das Fluix ME Smart Cable die verwendeten [Channel](#channel) an, unterstützt aber nicht, wie kleinere Kabel, den ME Toggle Bus.
 
 ## Channel
 
-![[mecontroller.png]]
+!mecontroller.png
 
-Die [ME Systeme](#me-system) in [Applied Energistics](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](Applied%20Energistics#Energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](Applied%20Energistics#ME%20System) kann so eine Menge [Energie](Applied%20Energistics#Energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
+Die [ME Systeme](#me-system) in [Applied Energistics](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
 
 ## Energie
 
-![[energy_cell.png]]
+!energy_cell.png
 
-[ME Netzwerke](Applied%20Energistics#ME%20System) benötigen [Energie](Applied%20Energistics#Energie) um zu funktionieren. Diese wird in AE pro Tick ($\frac{ae}{t}$) gemessen. Um das [System](Applied%20Energistics#ME%20System) mit [Energie](Applied%20Energistics#Energie) zu versorgen kann entweder eine [[Vibration Chamber]] verbunden oder ein [[Energy Acceptor]] genutzt werden um Energie Quellen kompatibler Mods genutzt werden.
+[ME Netzwerke](#me-system) benötigen [Energie](#energie) um zu funktionieren. Diese wird in AE pro Tick ($\frac{ae}{t}$) gemessen. Um das [System](#me-system) mit [Energie](#energie) zu versorgen kann entweder eine Vibration Chamber verbunden oder ein Energy Acceptor genutzt werden um Energie Quellen kompatibler Mods genutzt werden.
 
-In einer [[Energy Cell]] oder einer [[Dense Energy Cell]] können bis zu 200'000 bzw. 1'600'000 AE gespeichert werden. Sie akzeptieren [Energie](Applied%20Energistics#Energie) nicht direkt sondern erhöhen die Kapazität eines bereits existierenden [Systems](Applied%20Energistics#ME%20System).
+In einer Energy Cell oder einer Dense Energy Cell können bis zu 200'000 bzw. 1'600'000 AE gespeichert werden. Sie akzeptieren [Energie](#energie) nicht direkt sondern erhöhen die Kapazität eines bereits existierenden [Systems](#me-system).
 
-[[Quarz Fiber]] kann genutzt werden um nur [Energie](Applied%20Energistics#Energie) ohne etwas anderes zwischen [ME Netzwerken](Applied%20Energistics#ME%20System) zu übertragen.
+Quarz Fiber kann genutzt werden um nur [Energie](#energie) ohne etwas anderes zwischen [ME Netzwerken](#me-system) zu übertragen.
 
 ## Wireless Access
 
-![[wireless_receiver.png]]
+!wireless_receiver.png
 
-Auf ein [ME System](Applied%20Energistics#ME%20System) kann aus der Ferne kabellos über ein [[Wireless Terminal]] zugegriffen werden. Davor muss ein [[Wireless Access Point]] am [System](Applied%20Energistics#ME%20System) angebracht werden und das [[Wireless Terminal]] muss in einem [[ME Security Terminal]] mit dem [System](Applied%20Energistics#ME%20System) verbunden werden. Die Reichweite der Verbindung lässt sich durch das installieren von [Wireless Boostern](Wireless%20Booster.md) im [[Wireless Access Point]] erhöhen. Dies erhöht aber auch den [Energieverbrauch](Applied%20Energistics#Energie).
+Auf ein [ME System](#me-system) kann aus der Ferne kabellos über ein Wireless Terminal zugegriffen werden. Davor muss ein Wireless Access Point am [System](#me-system) angebracht werden und das Wireless Terminal muss in einem ME Security Terminal mit dem [System](#me-system) verbunden werden. Die Reichweite der Verbindung lässt sich durch das installieren von Wireless Boostern im Wireless Access Point erhöhen. Dies erhöht aber auch den [Energieverbrauch](#energie).
 
 ## Auto-Crafting
 
-![[molecular_assembler.png]]
+!molecular_assembler.png
 
-[[Applied Energistics]] ermöglicht es ein [ME System](Applied%20Energistics#ME%20System) automatisch, in Patterns gespeicherte Rezepte, craften zu lassen. Mehr Informationen darüber sind [hier](https://appliedenergistics.github.io/features/auto-crafting) zu finden.
+Applied Energistics ermöglicht es ein [ME System](#me-system) automatisch, in Patterns gespeicherte Rezepte, craften zu lassen. Mehr Informationen darüber sind [hier](https://appliedenergistics.github.io/features/auto-crafting) zu finden.
