@@ -1,21 +1,26 @@
 ># Inhaltsverzeichnis
 >
 > - [Building and World](#building-and-world)
->   - [Twigs](#twigs)
->   - [Architects Palette](#architects-palette)
->   - [Blockus](#blockus)
->   - [BetterEnd](#betterend)
+> 	  - [Twigs](#twigs)
+> 	  - [Architects Palette](#architects-palette)
+> 	  - [Blockus](#blockus)
+> 	  - [BetterEnd](#betterend)
+> 	  - [YUNGs Mods](#yungs-mods)
+> 		  - [Better Dungeons](#better-dungeons)
+> 		  - [Better Mineshafts](yungs-better-mineshafts)
+> 		  - [Better Strongholds](#better-strongholds)
+> 		  - [Bridges](#bridges)
 > - [Technik](#technik)
->   - [Applied Energistics 2](#applied-energistics-2)
+> 	  - [Applied Energistics 2](#applied-energistics-2)
 > - [Utility](#utility)
->   - [Additional Additions](#additional-additions)
->   - [Arcanus](#arcanus)
->   - [Artifacts](#artifacts)
->   - [Artifality](#artifality)
->   - [Campanion](#campanion)
->   - [Beacon Overhaul](#beacon-overhaul)
+> 	  - [Additional Additions](#additional-additions)
+> 	  - [Arcanus](#arcanus)
+> 	  - [Artifacts](#artifacts)
+> 	  - [Artifality](#artifality)
+> 	  - [Campanion](#campanion)
+> 	  - [Beacon Overhaul](#beacon-overhaul)
 > - [Mobs](#mobs)
->   - [AdventureZ](#adventurez)
+> 	  - [AdventureZ](#adventurez)
 
 # Mods
 
@@ -36,6 +41,24 @@ Blockus ist eine Mod, die verschiedenste neue Blöcke hinzufügt.
 ### BetterEnd
 
 [BetterEnd](betterend) fügt neue Biome im End hinzu und verändert die bestehenden.
+
+### YUNGs Mods
+
+#### Better Dungeons
+
+YUNG's Better Dungeons überarbeitet die Vanille-Dungeons und fügt drei neue Dungeons hinzu: Katakomben, Festungen der Untoten und Spinnenhöhlen!
+
+#### Better Mineshafts
+
+[YUNGs Better Mineshafts](yungs-better-mineshafts) verändert die verlassenen Minenschächte der Vanilla-Version komplett und verwandelt sie von langweiligen geraden Linien in dynamische, abwechslungsreiche Tunnelsysteme.
+
+#### Better Strongholds
+
+YUNGs Better Strongholds ist eine komplette Neugestaltung von Minecraft-Strongholds, die sie viel komplexer und interresanter macht, während sie dem Vanilla-Thema treu bleibt. Es gibt über 15 verschiedene Räume, verschiedene Arten von Tunneln und Gängen, Treppen, Fallen und sogar versteckte Bereiche!
+
+#### Bridges
+
+YUNG's Bridges fügt dem Spiel natürlich generierte Brücken hinzu, davon über 15 verschiedene Arten, jede mit biomspezifischen Varianten!
 
 ## Technik
 
