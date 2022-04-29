@@ -21,7 +21,7 @@ Die [ME Systeme](#me-system) in [Applied Energistics 2](#) benötigen [Channels]
 
 ![energy_cell](https://user-images.githubusercontent.com/76227605/165812180-da835cb7-08a9-424a-bab2-29d7e748d8fd.png)
 
-[ME Netzwerke](#me-system) benötigen [Energie](#energie) um zu funktionieren. Diese wird in AE pro Tick ($\frac{ae}{t}$) gemessen. Um das [System](#me-system) mit [Energie](#energie) zu versorgen kann entweder eine Vibration Chamber verbunden oder ein Energy Acceptor genutzt werden um Energie Quellen kompatibler Mods genutzt werden.
+[ME Netzwerke](#me-system) benötigen [Energie](#energie) um zu funktionieren. Diese wird in AE pro Tick (ae/t) gemessen. Um das [System](#me-system) mit [Energie](#energie) zu versorgen kann entweder eine Vibration Chamber verbunden oder ein Energy Acceptor genutzt werden um Energie Quellen kompatibler Mods genutzt werden.
 
 In einer Energy Cell oder einer Dense Energy Cell können bis zu 200'000 bzw. 1'600'000 AE gespeichert werden. Sie akzeptieren [Energie](#energie) nicht direkt sondern erhöhen die Kapazität eines bereits existierenden [Systems](#me-system).
 
