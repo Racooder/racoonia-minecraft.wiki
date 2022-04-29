@@ -15,7 +15,7 @@ Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Cra
 
 ![controller](https://user-images.githubusercontent.com/76227605/165812145-4490713e-d384-4816-a3d2-c3dc21e3a3a5.png)
 
-Die [ME Systeme](#me-system) in [Applied Energistics 2](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er $\frac{1}{128}$ [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
+Die [ME Systeme](#me-system) in [Applied Energistics 2](#) benötigen [Channels](#channel) um Geräte zu unterstützen die Dienste des Netzwerks nutzen. Für jeden Block den ein Signal durchqueren muss um sein Ziel zu erreichen verbraucht er 1/128 [Energie (AE)](#energie). Durch das perfektionieren der Struktur eines [ME Netzwerks](#me-system) kann so eine Menge [Energie](#energie) und Ressourcen gespart werden. Mehr Informationen sind [hier](https://appliedenergistics.github.io/features/me-network/channels) zu finden.
 
 ## Energie
 
