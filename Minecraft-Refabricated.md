@@ -1,5 +1,6 @@
-># Inhaltsverzeichnis
+ ># Inhaltsverzeichnis
 >
+> - [Modliste](modlist)
 > - [Building and World](#building-and-world)
 > 	  - [Twigs](#twigs)
 > 	  - [Architects Palette](#architects-palette)
@@ -21,6 +22,10 @@
 > 	  - [Beacon Overhaul](#beacon-overhaul)
 > - [Mobs](#mobs)
 > 	  - [AdventureZ](#adventurez)
+
+# Modliste
+
+Eine Liste aller Mods mit Creator und (falls vorhanden) eigenem Wiki ist [hier](modlist) zu finden.
 
 # Mods
 
