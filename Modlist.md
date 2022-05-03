@@ -140,7 +140,6 @@
 | [Quartz Elevator]()                              | [atonkish]()          |                                                                                                                            |
 | [Raised]()                                       | [yurisuika]()         |                                                                                                                            |
 | [Replanter]()                                    | [Areuthreateningme]() |                                                                                                                            |
-| [Replanter]()                                    | [Areuthreateningme]() |                                                                                                                            |
 | [Rhino]()                                        | [LatvianModder]()     |                                                                                                                            |
 | [Roughly Enough Items (REI)]()                   | [shedaniel]()         |                                                                                                                            |
 | [Roughly Enough Ressources (RER)]()              | [theorbagain]()       |                                                                                                                            |
@@ -151,7 +150,7 @@
 | [Spyglass Improvements: Zoom, Quick Access...]() | [Im_JC52]()           |                                                                                                                            |
 | [Staff of Building]()                            | [Draylar1]()          |                                                                                                                            |
 | [StepUpNext]()                                   | [Giselbaer]()         |                                                                                                                            |
-| [Terralith]()                                    | [Starmute]()          |                                                                                                                            |
+| [Terralith]()                                    | [Starmute]()          | [https://stardustlabs.miraheze.org/wiki/Special:MyLanguage/Terralith](https://stardustlabs.miraheze.org/wiki/Special:MyLanguage/Terralith)                                                                                                                           |
 | [TimeOutOut]()                                   | [Megastary]()         |                                                                                                                            |
 | [Tool Stats]()                                   | [DarkhaxDev]()        |                                                                                                                            |
 | [ToolTipFix]()                                   | [Kyrptonaught]()      |                                                                                                                            |
