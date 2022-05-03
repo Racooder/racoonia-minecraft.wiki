@@ -2,6 +2,8 @@
 
 ## [Minecraft Refabricated](minecraft-refabricated)
 
+[Modlist](modlist)
+
 ### [Building and World](minecraft-refabricated#building-and-world)
 
 - [Twigs](minecraft-refabricated#twigs)
