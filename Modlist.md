@@ -1,10 +1,10 @@
 | Mod                                              | Creator               | Wiki                                                                                                                       |
 | ------------------------------------------------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [Additional Additions]()                         | [dqu1jjj]()           | [https://github.com/Additional-Mods/additionaladditions/wiki](https://github.com/Additional-Mods/additionaladditions/wiki) |
+| [Additional Additions]()                         | [dqu1jjj]()           | [https://github.com](https://github.com/Additional-Mods/additionaladditions/wiki) |
 | [Advancement Plaques]()                          | [Grend_G]()           |                                                                                                                            |
 | [Advancement Screenshot]()                       | [Serilium]()          |                                                                                                                            |
 | [AdvancementInfo]()                              | [Giselbaer]()         |                                                                                                                            |
-| [AdventureZ]()                                   | [Globox_Z]()          | [https://globoxwiki.com/mods/adventurez/](https://globoxwiki.com/mods/adventurez/)                                         |
+| [AdventureZ]()                                   | [Globox_Z]()          | [https://globoxwiki.com](https://globoxwiki.com/mods/adventurez/)                                         |
 | [Ambient Enviroment]()                           | [Jaredlll08]()        |                                                                                                                            |
 | [Anchor]()                                       | [moonflowerteam]()    |                                                                                                                            |
 | [Animal Feeding Trough]()                        | [Slexom]()            |                                                                                                                            |
@@ -16,7 +16,7 @@
 | [Architectury API]()                             | [shedaniel]()         |                                                                                                                            |
 | [ARRP]()                                         | [one_point_o]()       |                                                                                                                            |
 | [Artifacts]()                                    | [florensie]()         |                                                                                                                            |
-| [Artifality]()                                   | [PinkGoosik]()        | [https://pinkgoosik.github.io/artifality/](https://pinkgoosik.github.io/artifality/)                                       |
+| [Artifality]()                                   | [PinkGoosik]()        | [https://pinkgoosik.github.io](https://pinkgoosik.github.io/artifality/)                                       |
 | [AttributeFix]()                                 | [DarkhaxDev]()        |                                                                                                                            |
 | [Auth Me]()                                      | [Axieum]()            |                                                                                                                            |
 | [Balm]()                                         | [BlayTheNinth]()      |                                                                                                                            |
@@ -27,14 +27,14 @@
 | [Better Mount HUD]()                             | [Lortseam_]()         |                                                                                                                            |
 | [Better Ping Display]()                          | [Quintinity]()        |                                                                                                                            |
 | [Better Sodium Video Settings Button]()          | [LimeShulkerBox]()    |                                                                                                                            |
-| [BetterEnd]()                                    | [paulevs]()           | [https://github.com/paulevsGitch/BetterEnd/wiki](https://github.com/paulevsGitch/BetterEnd/wiki)                           |
+| [BetterEnd]()                                    | [paulevs]()           | [https://github.com](https://github.com/paulevsGitch/BetterEnd/wiki)                           |
 | [Blockus]()                                      | [Brandcraft_]()       |                                                                                                                            |
 | [Blossom]()                                      | [yurisuika]()         |                                                                                                                            |
 | [Bookshelf]()                                    | [DarkhaxDev]()        |                                                                                                                            |
 | [Capybara]()                                     | [ZestyBlaze]()        |                                                                                                                            |
 | [Carrier]()                                      | [GabrielHOlv]()       |                                                                                                                            |
 | [Cave Tweaks]()                                  | [Starmute]()          |                                                                                                                            |
-| [CC: Restiched]()                                | [merithtk]()          | [http://www.computercraft.info/wiki/Main_Page](http://www.computercraft.info/wiki/Main_Page)                               |
+| [CC: Restiched]()                                | [merithtk]()          | [http://www.computercraft.info](http://www.computercraft.info/wiki/Main_Page)                               |
 | [Chalk]()                                        | [DaFuqsy]()           |                                                                                                                            |
 | [Chat Heads]()                                   | [dzwdz]()             |                                                                                                                            |
 | [Cherished Worlds]()                             | [TheIllusiveC4]()     |                                                                                                                            |
@@ -49,8 +49,8 @@
 | [Clumps]()                                       | [Jaredlll08]()        |                                                                                                                            |
 | [Cloth Config API]()                             | [shedaniel]()         |                                                                                                                            |
 | [Collective]()                                   | [Serilum]()           |                                                                                                                            |
-| [Comforts]()                                     | [TheIllusiveC4]()     | [https://github.com/TheIllusiveC4/Comforts/wiki](https://github.com/TheIllusiveC4/Comforts/wiki)                           |
-| [Companion]()                                    | [Snownee_]()          | [https://github.com/TerraformersMC/Campanion/wiki](https://github.com/TerraformersMC/Campanion/wiki)                       |
+| [Comforts]()                                     | [TheIllusiveC4]()     | [https://github.com](https://github.com/TheIllusiveC4/Comforts/wiki)                           |
+| [Companion]()                                    | [Snownee_]()          | [https://github.com](https://github.com/TerraformersMC/Campanion/wiki)                       |
 | [Connectible Chains]()                           | [legoatoom]()         |                                                                                                                            |
 | [Continuity]()                                   | [Pepper_Bell]()       |                                                                                                                            |
 | [Controlling]()                                  | [Jaredlll08]()        |                                                                                                                            |
@@ -79,13 +79,13 @@
 | [Enchanted ToolTips]()                           | [Kyrptonaught]()      |                                                                                                                            |
 | [Entity Culling]()                               | [tr9zw]()             |                                                                                                                            |
 | [Extra Generators]()                             | [D4rkness_King]()     |                                                                                                                            |
-| [ExtraSounds]()                                  | [stashymane]()        | [https://github.com/stashymane/extra-sounds/wiki](https://github.com/stashymane/extra-sounds/wiki)                         |
+| [ExtraSounds]()                                  | [stashymane]()        | [https://github.com](https://github.com/stashymane/extra-sounds/wiki)                         |
 | [Fabric API]()                                   | [modmuss50]()         |                                                                                                                            |
 | [Fabric Language Kotlin]()                       | [modmuss50]()         |                                                                                                                            |
 | [Fabric Language Scala]()                        | [modmuss50]()         |                                                                                                                            |
 | [Falling Leaves]()                               | [RandomMcSomethin]()  |                                                                                                                            |
 | [FancyMenu]()                                    | [Keksuccino]()        | [http://fm.keksuccino.com](http://fm.keksuccino.com)                                                                       |
-| [Farmer's Delight]()                             | [NewHoryzon]()        | [https://github.com/vectorwing/FarmersDelight/wiki](https://github.com/vectorwing/FarmersDelight/wiki)                     |
+| [Farmer's Delight]()                             | [NewHoryzon]()        | [https://github.com](https://github.com/vectorwing/FarmersDelight/wiki)                     |
 | [Farsight]()                                     | [someaddon]()         |                                                                                                                            |
 | [FastBench for Fabric]()                         | [tfarecnim]()         |                                                                                                                            |
 | [FerriteCore]()                                  | [malte0811]()         |                                                                                                                            |
@@ -93,11 +93,11 @@
 | [Flytre Lib (FlytreLib)]()                       | [Flytre7]()           |                                                                                                                            |
 | [Forge Config API Port]()                        | [Fuzs_]()             |                                                                                                                            |
 | [GeckoLib]()                                     | [ThanosGecko]()       |                                                                                                                            |
-| [Glassential]()                                  | [UpcraftLP]()         | [https://ftb.fandom.com/wiki/Glassential](https://ftb.fandom.com/wiki/Glassential)                                         |
+| [Glassential]()                                  | [UpcraftLP]()         | [https://ftb.fandom.com](https://ftb.fandom.com/wiki/Glassential)                                         |
 | [Goblin Traders]()                               | [RobertHatterson]()   |                                                                                                                            |
 | [Guard Villagers]()                              | [MrSterner_]()        |                                                                                                                            |
 | [Iceberg]()                                      | [Grend_G]()           |                                                                                                                            |
-| [Illuminations]()                                | [doctor4t]()          | [https://ladysnake.github.io/wiki/illuminations/](https://ladysnake.github.io/wiki/illuminations/)                         |
+| [Illuminations]()                                | [doctor4t]()          | [https://ladysnake.github.io](https://ladysnake.github.io/wiki/illuminations/)                         |
 | [Improved Stations]()                            | [shedaniel]()         |                                                                                                                            |
 | [Incantationem]()                                | [Luligabi12]()        |                                                                                                                            |
 | [Indium]()                                       | [comp500]()           |                                                                                                                            |
