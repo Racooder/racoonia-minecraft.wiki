@@ -34,6 +34,3 @@
 - [Campanion](minecraft-refabricated#campanion)
 - [Beacon Overhaul](beacon-overhaul)
 
-### [Mobs](minecraft-refabricated#mobs)
-
-- [AdventureZ](#adventurez)
