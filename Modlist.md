@@ -6,7 +6,6 @@ _Info: Momentan sind nur die Links zu den eigenen Wikis der Mods fertig. Alle an
 | [Advancement Plaques]()                          | [Grend_G]()           |                                                                                                  |
 | [Advancement Screenshot]()                       | [Serilium]()          |                                                                                                  |
 | [AdvancementInfo]()                              | [Giselbaer]()         |                                                                                                  |
-| [AdventureZ]()                                   | [Globox_Z]()          | [globoxwiki.com](https://globoxwiki.com/mods/adventurez/)                                        |
 | [Ambient Enviroment]()                           | [Jaredlll08]()        |                                                                                                  |
 | [Anchor]()                                       | [moonflowerteam]()    |                                                                                                  |
 | [Animal Feeding Trough]()                        | [Slexom]()            |                                                                                                  |
