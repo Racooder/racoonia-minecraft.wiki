@@ -71,6 +71,8 @@ YUNG's Bridges fügt dem Spiel natürlich generierte Brücken hinzu, davon über
 
 [Applied Energistics 2](applied-energistics-2) ermöglich es ein fortschrittliches Lagersystem zu bauen. Aus einem ME Controller, einem ME Drive und einem ME Terminal (oder einem ME Crafting Terminal) kann die einfachste Form eines [ME Systems](applied-energistics-2#me-system) gebaut werden, worin Items gespeichert werden können und darin automatisch sortiert werden. Dies kann im Nachhinein noch erweitert werden und zum Beispiel [Auto-Crafting](applied-energistics-2#auto-crafting) oder [Wireless Access](applied-energistics-2#wireless-access) hinzugefügt werden. Alle hinzugefügten Blöcke müssen mit Kabeln mit dem ME Controller verbunden werden.
 
+**_WICHTIG: [Inscriber](applied-energistics-2#inscriber) Plates sind nicht wie normalerweiße in [Meteoriten](applied-energistics-2#meteoriten) zu finden sondern in anderen Strukturen mehr dazu [hier](applied-energistics-2#inscriber-plates)_**
+
 ## Utility
 
 ### Additional Additions
