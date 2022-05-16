@@ -1,3 +1,5 @@
+_Info: Momentan sind nur die Links zu den eigenen Wikis der Mods fertig. Alle anderen werden später ergänzt. Es ist jeder willkommen Links zu ergänzen._
+
 | Mod                                              | Creator               | Wiki                                                                                             |
 | ------------------------------------------------ | --------------------- | ------------------------------------------------------------------------------------------------ |
 | [Additional Additions]()                         | [dqu1jjj]()           | [github.com](https://github.com/Additional-Mods/additionaladditions/wiki)                        |
