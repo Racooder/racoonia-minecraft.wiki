@@ -20,8 +20,6 @@
 > 	  - [Artifality](#artifality)
 > 	  - [Campanion](#campanion)
 > 	  - [Beacon Overhaul](#beacon-overhaul)
-> - [Mobs](#mobs)
-> 	  - [AdventureZ](#adventurez)
 
 # Modliste
 
@@ -100,9 +98,3 @@ Campanion ist eine Mod die das Leben in der Fremde mit zusätzlichen Gegenständ
 ### Beacon Overhaul
 
 [Beacon Overhaul](beacon-overhaul) führt ein Stufensystem und eine bessere Effektskalierung für Beacons ein.
-
-## Mobs
-
-### AdventureZ
-
-AdventureZ enthält mehrere gefährliche, aber auch freundliche Mobs, die die Welt lebendiger, aber auch anspruchsvoller machen. Zwei Bosse mit funkelnder Beute können besiegt werden.
