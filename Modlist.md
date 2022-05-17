@@ -65,7 +65,6 @@ _Info: Momentan sind nur die Links zu den eigenen Wikis der Mods fertig. Alle an
 | [Detail Armor Bar]()                             | [빨간라]()            |                                                                                                  |
 | [Dimension Fix]()                                | [shedaniel]()         |                                                                                                  |
 | [Disable Custom Worlds Advice]()                 | [rdvdev2]()           |                                                                                                  |
-| [DragonLoot]()                                   | [pois1xlive]()        |                                                                                                  |
 | [Drink Beer]()                                   | [Lekavar]()           |                                                                                                  |
 | [Dual Riders]()                                  | [Flytre7]()           |                                                                                                  |
 | [Dusk]()                                         | [someaddon]()         |                                                                                                  |
