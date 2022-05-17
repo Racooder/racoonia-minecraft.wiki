@@ -12,7 +12,6 @@ _Info: Momentan sind nur die Links zu den eigenen Wikis der Mods fertig. Alle an
 | [AntiGhost]()                                    | [Giselbaer]()         |                                                                                                  |
 | [AppleSkin]()                                    | [squeek502]()         |                                                                                                  |
 | [Applied Energistics 2]()                        | [AlgorithmX2]()       | [appliedenergistics.github.io](https://appliedenergistics.github.io)                             |
-| [Arcanus]()                                      | [Camellias_]()        |                                                                                                  |
 | [Architect's Palette]()                          | [slomax907]()         |                                                                                                  |
 | [Architectury API]()                             | [shedaniel]()         |                                                                                                  |
 | [ARRP]()                                         | [one_point_o]()       |                                                                                                  |
@@ -102,7 +101,6 @@ _Info: Momentan sind nur die Links zu den eigenen Wikis der Mods fertig. Alle an
 | [Improved Stations]()                            | [shedaniel]()         |                                                                                                  |
 | [Incantationem]()                                | [Luligabi12]()        |                                                                                                  |
 | [Indium]()                                       | [comp500]()           |                                                                                                  |
-| [Industrial Revolution]()                        | [GabrielHOlv]()       |                                                                                                  |
 | [Ingredient Extension]()                         | [Jaredlll08]()        |                                                                                                  |
 | [Inventory HUD+]()                               | [dmitrylovin]()       |                                                                                                  |
 | [Iris Shaders]()                                 | [coderbot]()          |                                                                                                  |
