@@ -1,9 +1,10 @@
 # [Racoonia Minecraft](home)
 
+[Gallery](gallery)
+
 ## [Minecraft Refabricated](minecraft-refabricated)
 
-- [Modlist](modlist)
-- [Gallery](gallery)
+[Modlist](modlist)
 
 ### [Building and World](minecraft-refabricated#building-and-world)
 
