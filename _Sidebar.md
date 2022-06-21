@@ -2,9 +2,8 @@
 
 ## [Minecraft Refabricated](minecraft-refabricated)
 
-[Modlist](modlist)
-
-[Screenshots](screenshots)
+- [Modlist](modlist)
+- [Gallery](gallery)
 
 ### [Building and World](minecraft-refabricated#building-and-world)
 
