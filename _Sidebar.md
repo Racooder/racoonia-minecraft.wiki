@@ -3,6 +3,7 @@
 ## [Minecraft Refabricated](minecraft-refabricated)
 
 [Modlist](modlist)
+[Screenshots](screenshots)
 
 ### [Building and World](minecraft-refabricated#building-and-world)
 
