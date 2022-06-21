@@ -26,3 +26,17 @@
 ![bot-logo](https://user-images.githubusercontent.com/76227605/174876845-8c970ab2-5e08-4098-bcbd-fd501aa23ebc.jpg)
 ![create-sea](https://user-images.githubusercontent.com/76227605/174876888-5072813f-ccd2-4d07-b7e1-739f47233d33.jpg)
 ![racoonia-banner](https://user-images.githubusercontent.com/76227605/174876897-14db4e5f-45f4-4981-98d4-fc59b482b217.png)
+
+## Modpack Installation
+
+![download-modpack](https://user-images.githubusercontent.com/76227605/174883381-041c85cd-e144-42cd-b8b1-959200ef19f4.png)
+![download-curseforge](https://user-images.githubusercontent.com/76227605/174883405-fc3987eb-f9f9-459e-aa98-f92b145ccc9f.png)
+![installation-complete](https://user-images.githubusercontent.com/76227605/174883444-a9a2690c-0608-4b24-9ac7-0dc1b5089e17.png)
+![welcome-to-curseforge](https://user-images.githubusercontent.com/76227605/174883489-ccf735d6-56c5-49a3-8438-85871f96d6eb.png)
+![choose-a-game](https://user-images.githubusercontent.com/76227605/174883545-d73d1e26-5342-42dc-af64-5a14b51181c9.png)
+![choose-location](https://user-images.githubusercontent.com/76227605/174883558-470bef7f-755b-4d07-811e-a4071984b9e9.png)
+![create-profile](https://user-images.githubusercontent.com/76227605/174883637-0609c683-2e9c-4a27-83cd-25ad94024940.png)
+![import-modpack](https://user-images.githubusercontent.com/76227605/174883655-dc6ee426-1716-4542-ac67-de4197c13cec.png)
+![open-file](https://user-images.githubusercontent.com/76227605/174883679-95c2ff69-b508-4f59-b07e-5699f89aa53d.png)
+![play-modpack](https://user-images.githubusercontent.com/76227605/174883737-5b5ff628-6809-4cd8-a8b4-8fb4525db4c8.png)
+![minecraft-launcher](https://user-images.githubusercontent.com/76227605/174883757-27aa7f40-f0ef-4983-b691-1894cfa19339.png)
