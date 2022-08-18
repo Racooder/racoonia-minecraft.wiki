@@ -2,6 +2,6 @@
 
 Hier findest du Informationen über unsere Modpacks.
 
-## Modpacks
+## Wikis
 
 - [Minecraft Refabricated](Minecraft-Refabricated)
