@@ -1,3 +1,7 @@
+## The Wild Update
+
+![wild-wallpaper](https://user-images.githubusercontent.com/76227605/185397671-4ffce4e0-aaf4-4c93-a9f9-377ec84e2099.png)
+
 ## Minecraft Refabricated
 
 ![amethyst-jungle](https://user-images.githubusercontent.com/76227605/174876580-de579c83-42d8-4ccb-bf76-0aa1ba88e98c.png)
