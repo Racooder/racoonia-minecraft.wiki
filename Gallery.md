@@ -1,5 +1,7 @@
 ## The Wild Update
 
+![jukebox-allay](https://user-images.githubusercontent.com/76227605/185678108-1cba86a2-756b-4a00-acc3-fbf536175bc7.png)
+![mangrove-swamp](https://user-images.githubusercontent.com/76227605/185678127-c4bb5e3a-af50-49e5-9174-2a6ae6db00c4.png)
 ![wild-wallpaper](https://user-images.githubusercontent.com/76227605/185397671-4ffce4e0-aaf4-4c93-a9f9-377ec84e2099.png)
 
 ## Minecraft Refabricated
